@@ -6,7 +6,7 @@
 
 #### Front Matter 
 
-1. Note that the "Front Matter" is written in the original file, such as `root/index.htm.`, but not the generated file in `_site`.  When `jekyll serve` is executed, the original file will have been generated a new file in `_site` to replace the old one.
+1. Note that the "Front Matter" is written in the original file, such as `root/index.htm.`, but not the generated file in `_site`.  When `jekyll serve` is executed, the original file will generate a new file in `_site` to replace the old one.
 2. You must populate "Front Matter" to your file if you want to use "Liquid Tags" in Jekyll.
 
 #### 4. Layouts
@@ -147,3 +147,57 @@ main:
     url: /about/
 ```
 
+#### Add New Pages
+
+How to add a new page? 
+
+For an instance, I want to add a folder named `_programming` and put all the articles about software engineering, programming and something about it to it. 
+
+1. Register the `collection` in the `_config.yml`.
+
+   ```yaml
+   collections:
+     programming:
+       output: true
+       permalink: /:collection/:path/
+   ```
+
+2. Set defaults of front matter for all the pages in  the folder of `_programming`.
+
+   ```yaml
+   defaults:
+     - scope:
+         path: ""
+         type: programming		# Note "type" matches the "programming" in "collections."
+       values:
+         layout: single
+   ```
+
+3. Create a list page: `_pages/programming.md`.
+
+   ```yaml
+   ---
+   title: "Programming"
+   layout: collection
+   permalink: /programming/
+   collection: programming
+   entries_layout: list	# There are alternative values like "grid". 
+   ---
+   ```
+
+4. Make sure `_pages` is included.
+
+   ```yaml
+   include:
+   	_pages
+   ```
+
+5. Add the link the the `_data/navigation.yml`.
+
+   ```yaml
+   main:
+     - title: "Programming"
+       url: /programming/
+   ```
+
+6. At last, add some articles to `_programming/` and rerun Jekyll. 
