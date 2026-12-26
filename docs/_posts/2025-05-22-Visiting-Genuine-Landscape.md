@@ -1,5 +1,6 @@
 ---
-author: Nicholas
+title: "Visiting Genuine Landscape"
+date: 2025-5-22
 ---
 As Artificial Intellengence is becoming more and more popular, many generated video have been releasing on the Internet. 
 

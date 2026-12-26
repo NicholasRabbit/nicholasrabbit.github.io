@@ -114,7 +114,7 @@ analytics:
 
 # Site Author
 author:
-  name             : "Xianghui"
+  name             : ""
   avatar           : "/assets/images/sasuke.jpg"   # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : "A craftsman"
   # location         : "Somewhere on the earth"
@@ -317,19 +317,29 @@ compress_html:
   ignore:
     envs: development
 
+collections:
+  programming: 
+    output: true
+    permalink: /:collection/:path
+
 
 # Defaults
 defaults:
-  # _posts
+  # configuration of _posts
   - scope:
       path: ""
       type: posts
     values:
       layout: single
-      author_profile: true
+      author_profile: false # Display the author's profile 
       read_time: # true 
       comments: # true
       share: # true
       related: false # true
       show_date: false
-
+  - scope:
+      path: ""
+      type: programming 
+    values:
+      layout: single
+      show_date: true

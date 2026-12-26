@@ -1,20 +1,14 @@
 var store = [{
         "title": "Focus",
-        "excerpt":"Sometimes I can’t focus on one thing. Even though nobody interrupts me, I just want to do many things at the same time. Consequently, I made a lot of mistakes and didn’t achieve any goal. I feel frustrated when a lot of time is wated. “Focus is essential for effective...","categories": [],
+        "excerpt":"Sometimes I can’t focus on one thing. Even though nobody interrupts me, I just want to do many things at the same time. Consequently, I made a lot of mistakes and didn’t achieve any goal. I feel frustrated when a lot of time is wasted. “Focus is essential for effective...","categories": [],
         "tags": [],
         "url": "/Focus/",
         "teaser": null
       },{
         "title": "Learning Programming in Ten Years",
-        "excerpt":"Today I read an essay in which the author harshly criticised the trend of learning programming in a few hours or a few days. The author provided adequate proofs to challenge the view and concluded that it at least takes ten years or 10,000 hours to learn programming. As a...","categories": [],
+        "excerpt":"Today I read an essay in which the author harshly criticised the trend of learning programming in a few hours or a few days. The author provided adequate evidence to challenge the view and concluded that it at least takes ten years or 10,000 hours to learn programming. As a...","categories": [],
         "tags": [],
         "url": "/Learning-Programming-in-Ten-Years/",
-        "teaser": null
-      },{
-        "title": "It's Not An Effective Way of Programming",
-        "excerpt":"I was bitterly frustrated today because I couldn’t optimise some legacy  code which is quite cluttered. A whole day was wasted and there wasn’t any solution yet.  Presumably, it is not the right way of programming.   ","categories": ["Programming"],
-        "tags": ["Unit Test","TDD"],
-        "url": "/programming/Not-An-Effective-Way-of-Programming/",
         "teaser": null
       },{
         "title": "Refactoring Legacy Code",
@@ -63,5 +57,17 @@ var store = [{
         "excerpt":"As Artificial Intellengence is becoming more and more popular, many generated video have been releasing on the Internet. Whereas, I was not astound by these fabulously well generated scenery which was not breathtaking at all. On the contrary, I have subscribed some travelling and geographic channels in which considerable number...","categories": [],
         "tags": [],
         "url": "/Visiting-Genuine-Landscape/",
+        "teaser": null
+      },{
+        "title": "John’s Stop Sign",
+        "excerpt":"This is my speech transcript in a Toastmasters Club. An introduction I am going to tell a story about how I got my full driver licence in New Zealand. Why do I need a full driver licence? After I came to New Zealand and started learning at Wintec, I wanted...","categories": [],
+        "tags": [],
+        "url": "/John-s-Stop-Sign/",
+        "teaser": null
+      },{
+        "title": "It's Not An Effective Way of Programming",
+        "excerpt":"I was bitterly frustrated today because I couldn’t optimise some legacy  code which is quite cluttered. A whole day was wasted and there wasn’t any solution yet.  Presumably, it is not the right way of programming.   ","categories": [],
+        "tags": [],
+        "url": "/programming/2024-04-03-Not-An-Effective-Way-of-Programming",
         "teaser": null
       }]

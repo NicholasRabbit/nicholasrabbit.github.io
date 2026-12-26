@@ -10,5 +10,8 @@ main:
     url: /
   - title: "Posts"
     url: /posts/
+  - title: "Programming"
+    url: /programming/
   - title: "About"
     url: /about/
+
